@@ -1,22 +1,28 @@
 import React from 'react';
+import { useNavigate } from "react-router-dom";
 
-class Contact extends React.Component {
-  render() {
+const Contact = () => {
+    const navigate = useNavigate();
     const contacts = [
-      { 
-        name: 'Sri.Yasim Khan M', 
-        phone: '+91 9447384678',
-        role: 'Conference Chair'
-      },
-      { 
-        name: 'Prof. Raj Kumar T', 
-        phone: '+91 9778328099',
-        role: 'Program Chair'
-      },
-      { 
-        name: 'Prof. Leena Thomas', 
+      {
+        name: 'Dr. Leena Thomas',
         phone: '+91 9400428880',
-        role: 'Organizing Chair'
+        role: 'Track 1 Contact'
+      },
+      {
+        name: 'Prof. Anitha Jose',
+        phone: '+91 9446428620',
+        role: 'Track 2 Contact'
+      },
+      {
+        name: 'Prof. Ammu Raj',
+        phone: '+91 8547397005',
+        role: 'Track 3 Contact'
+      },
+      {
+        name: 'Prof. Deepu V S',
+        phone: '+91 9746823926',
+        role: 'Track 4 Contact'
       }
     ];
 
@@ -29,7 +35,7 @@ class Contact extends React.Component {
           <h2 className="text-4xl font-bold text-white mb-8">
             Contact Us
           </h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {contacts.map((contact, index) => (
               <div 
                 key={index} 
@@ -62,8 +68,14 @@ class Contact extends React.Component {
               </div>
             ))}
           </div>
-          {/* Last Year Event Button */}
-            <div className="pt-8 border-t border-[#00B3B3] mt-8">
+          {/* Previous Events (archives): NCICPS 2026 above NCICPS 2025 */}
+            <div className="pt-8 border-t border-[#00B3B3] mt-8 space-y-4">
+              <button
+                onClick={() => navigate("/ncicps2026")}
+                className="w-full bg-gradient-to-r from-[#00B3B3] to-[#009999] hover:opacity-90 text-white font-bold py-3 px-6 rounded transition-all text-lg"
+              >
+                📋 Details of NCICPS 2026 Event
+              </button>
               <button
                 onClick={() => navigate("/ncicps2025")}
                 className="w-full bg-gradient-to-r from-[#00B3B3] to-[#009999] hover:opacity-90 text-white font-bold py-3 px-6 rounded transition-all text-lg"
@@ -74,8 +86,7 @@ class Contact extends React.Component {
         </div>
       </section>
     );
-  }
-}
+};
 
 export default Contact;
 

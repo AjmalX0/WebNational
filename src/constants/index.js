@@ -85,43 +85,56 @@ const services = [
 
 const experiences = [
   {
-    title: "Intelligent Physical Systems",
+    title: "Cyber Physical System and Intelligent Automation",
     icon: nickelfox,
     iconBg: "#E6DEDD",
     date: "Track I",
     points: [
-      "Internet of Things",
-      "Smart Grid",
-      "Electric Vehicles",
+      "Internet of Things (IoT)",
       "Edge Computing",
-      "Smart Energy & Control Systems",
+      "Smart Automation",
+      "Smart Manufacturing",
+      "Autonomous Vehicles",
     ],
   },
-    {
+  {
     title: "Computational Intelligence",
     icon: skillrisers,
     iconBg: "#E6DEDD",
     date: "Track II",
     points: [
-      "Artificial Intelligence",
-      "Machine Learning",
+      "AI & ML",
+      "Quantum Computing",
       "Computer Vision",
       "Data Science",
-      "Generative AI",
+      "Fuzzy Logic",
+      "Evolutionary Computation",
+      "Information Security",
     ],
   },
   {
-    title: "Cyber Security & Forensics",
+    title: "Cyber Security, Forensics and Resilient Computing",
     icon: newgen,
     iconBg: "#E6DEDD",
     date: "Track III",
     points: [
-      "Cyber Security",
-      "Digital Forensics",
-      "Ethical Hacking",
-      "Block Chain Security",
-      "VAPT",
-      "Cloud Security",
+      "Cyber Security and Privacy",
+      "Digital Forensics and Incident Response",
+      "Network and Cloud Forensics",
+      "Blockchain Technology and Security",
+      "AI-Driven Security and Malware Analysis",
+      "Cyber-Physical Systems Security and Resilient Computing",
+    ],
+  },
+  {
+    title: "Intelligent Sustainable Energy Systems and Storage Technologies",
+    icon: proximus,
+    iconBg: "#E6DEDD",
+    date: "Track IV",
+    points: [
+      "Sustainable and Resilient Energy Systems",
+      "Advanced Energy Storage Technologies",
+      "Intelligent Battery Management Systems in EVs",
     ],
   },
 ];
@@ -151,14 +164,14 @@ const projects = [
 ];
 
 const personalInfo = {
-  name: "NCICPS 26",
-  fullName: "NCICPS 26",
+  name: "NCICPS 27",
+  fullName: "NCICPS 27",
   email: "raishridhar619@gmail.com",
   role: "Software Developer",
-  about: `NCICPS'26 invites full paper submissions in various tracks. All accepted papers will be published in the conference proceedings, and selected papers will be published in the International Journal of Science Technology and Innovation (IJSTI).
+  about: `NCICPS'27 invites full paper submissions in various tracks. All accepted papers will be published in the conference proceedings, and selected papers will be published in a Scopus Indexed Journal, subject to the standards prescribed by the publisher (APC applies).
 
-We welcome innovative research, case studies, and practical applications in the fields of Intelligent Cyber Physical Systems, Computational Intelligence, and Cyber Security & Forensics.!`,
-  projectsIntro: `The 3rd National Conference on Intelligent Cyber Physical Systems (NCICPS'26) is a premier gathering of researchers, practitioners, and innovators in the field of cyber-physical systems and their intelligent applications.
+We welcome innovative research, case studies, and practical applications in the fields of Cyber Physical Systems and Intelligent Automation, Computational Intelligence, Cyber Security, Forensics and Resilient Computing, and Intelligent Sustainable Energy Systems and Storage Technologies.`,
+  projectsIntro: `The 4th National Conference on Intelligent Cyber Physical Systems (NCICPS'27) is a premier gathering of researchers, practitioners, and innovators in the field of cyber-physical systems and their intelligent applications.
 
 Join us in shaping the future of intelligent systems and their impact on our interconnected world.`,
 };

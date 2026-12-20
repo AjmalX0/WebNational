@@ -14,8 +14,8 @@ export default function Hero() {
 
   const images = [
     // load the images from the public folder
-      "/Page 1.png",
-      "/Page 2.png"
+      "/NCICPS27-Page1.png",
+      "/NCICPS27-Page2.png"
   ]
 
   const toggleDetails = (section) => {
@@ -54,17 +54,17 @@ export default function Hero() {
           {/* Left Column */}
           <div className="space-y-6">
             <div>
-              <h2 className="text-3xl font-bold mb-2">NCICPS 26</h2>
+              <h2 className="text-3xl font-bold mb-2">NCICPS 27</h2>
               <h1 className="text-4xl font-bold leading-tight mb-4">
-                3rd National Conference on Intelligent Cyber Physical Systems
+                4th National Conference on Intelligent Cyber Physical Systems
                 <br />
-                <span className="text-[#00B3B3]">06th May - 07th May 2026</span>
+                <span className="text-[#00B3B3]">19th March - 20th March 2027</span>
               </h1>
             </div>
                         {/* About Us Section */}
                         <div className="space-y-2">
               <p className="text-gray-300">
-                The 3rd National Conference on Intelligent Cyber Physical Systems (NCICPS'26) is a premier gathering of
+                The 4th National Conference on Intelligent Cyber Physical Systems (NCICPS'27) is a premier gathering of
                 researchers, practitioners, and innovators in the field of cyber-physical systems and their intelligent
                 applications.
               </p>

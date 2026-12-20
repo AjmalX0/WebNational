@@ -74,11 +74,11 @@ const About = () => {
         variants={fadeIn("", "", 0.1, 1)}
         className="mt-4 text-secondary text-[17px] max-w-3xl leading-[30px] list-disc list-inside"
       >
-        <li>Paper Submission Deadline: 23/03/2026</li>
-        <li>Notification of acceptance: 10/04/2026</li>
-        <li>Camera-Ready paper submission: 17/04/2026</li>
-        <li>Registration for conference: 18/04/2026</li>
-        {/* <li>Registration closes on: 20/02/2026</li>                              */}
+        <li>Paper Submission Deadline: 04/02/2027</li>
+        <li>Notification of acceptance: 02/03/2027</li>
+        <li>Camera-Ready paper submission: 08/03/2027</li>
+        <li>Registration for conference: 08/03/2027</li>
+        <li>Registration closes on: 12/03/2027</li>
       </motion.ul>
 
       <motion.div
