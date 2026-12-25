@@ -178,7 +178,7 @@ Join us in shaping the future of intelligent systems and their impact on our int
 
 const publicUrls = {
   resume:
-    "https://drive.google.com/file/d/1Kchd73WbLVeOm9yG9donM9s4qiv8mX8A/view",
+    "https://drive.google.com/file/d/1-mu2ZH7VMXIkfyfnuJnsh2aJw6kQzBtI/view",
   socialProfiles: {
     linkedin: {
       title: "linkedin",

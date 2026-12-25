@@ -14,8 +14,8 @@ export default function Hero() {
 
   const images = [
     // load the images from the public folder
-      "/NCICPS27-Page1.png",
-      "/NCICPS27-Page2.png"
+    "/NCICPS27-Page1.png",
+    // "/NCICPS27-Page2.png",
   ]
 
   const toggleDetails = (section) => {
@@ -61,8 +61,8 @@ export default function Hero() {
                 <span className="text-[#00B3B3]">19th March - 20th March 2027</span>
               </h1>
             </div>
-                        {/* About Us Section */}
-                        <div className="space-y-2">
+            {/* About Us Section */}
+            <div className="space-y-2">
               <p className="text-gray-300">
                 The 4th National Conference on Intelligent Cyber Physical Systems (NCICPS'27) is a premier gathering of
                 researchers, practitioners, and innovators in the field of cyber-physical systems and their intelligent
@@ -199,7 +199,6 @@ export default function Hero() {
                   Case Studies & Real-World Cyber Attacks <br/>
                   Introduction to Forensics Tools & Hardware Demonstration<br/>
                   Software Tools for Digital Forensics (Disk Imaging, Memory Analysis, etc.)
-
                   </p>
                 </div>
               )}
@@ -233,18 +232,16 @@ export default function Hero() {
                 </div>
               )}
             </div>
-
-            
           </div>
 
-          {/* Right Column - Modified for larger images without borders */}
+          {/* Right Column - Fitted Image */}
           <div className="space-y-6">
             {images.map((src, index) => (
-              <div key={index} className="bg-[#0d0d2a]">
+              <div key={index} className="bg-[#0d0d2a] rounded-lg overflow-hidden">
                 <img
                   src={src || "/placeholder.svg"}
                   alt={`Conference Information ${index + 1}`}
-                  className="w-full h-[500px] object-contain rounded-lg cursor-pointer hover:opacity-90 transition-opacity"
+                  className="w-full h-auto object-cover cursor-pointer hover:opacity-90 transition-opacity"
                   onClick={() => setSelectedImage(src)}
                 />
               </div>
@@ -274,4 +271,3 @@ export default function Hero() {
     </div>
   )
 }
-
