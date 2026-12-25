@@ -85,7 +85,7 @@ const services = [
 
 const experiences = [
   {
-    title: "Cyber Physical System and Intelligent Automation",
+    title: "Cyber Physical Systems and Intelligent Automation",
     icon: nickelfox,
     iconBg: "#E6DEDD",
     date: "Track I",
@@ -178,7 +178,7 @@ Join us in shaping the future of intelligent systems and their impact on our int
 
 const publicUrls = {
   resume:
-    "https://drive.google.com/file/d/1-mu2ZH7VMXIkfyfnuJnsh2aJw6kQzBtI/view",
+    "https://drive.google.com/file/d/1hk62mEf_nv5BxKVmXPzGSqACcwOBy5vw/view",
   socialProfiles: {
     linkedin: {
       title: "linkedin",
