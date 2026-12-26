@@ -33,7 +33,7 @@ const ServiceCard = ({ index, title, icon }) => {
 
 const About = () => {
   const handleLogin = () => {
-    window.open("https://cmt3.research.microsoft.com/NCICPS2026", "_blank", "noopener,noreferrer");
+    window.open("https://cmt3.research.microsoft.com/NCICPS2027", "_blank", "noopener,noreferrer");
   };
 
   return (
